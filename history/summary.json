@@ -167,23 +167,23 @@
     "url": "https://melody.red-mirror.com/",
     "icon": "https://icons.duckduckgo.com/ip3/melody.red-mirror.com.ico",
     "slug": "melody",
-    "status": "down",
-    "uptime": "78.81%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "58.60%",
-    "uptimeMonth": "90.47%",
-    "uptimeYear": "99.21%",
+    "status": "up",
+    "uptime": "78.80%",
+    "uptimeDay": "94.36%",
+    "uptimeWeek": "57.81%",
+    "uptimeMonth": "90.29%",
+    "uptimeYear": "99.19%",
     "time": 673,
-    "timeDay": 588,
-    "timeWeek": 726,
-    "timeMonth": 747,
+    "timeDay": 630,
+    "timeWeek": 725,
+    "timeMonth": 746,
     "timeYear": 640,
     "dailyMinutesDown": {
       "2026-11-30": 540,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 752,
-      "2026-12-03": 1
+      "2026-12-03": 81
     }
   },
   {
@@ -193,9 +193,9 @@
     "slug": "perl-diver-auth",
     "status": "down",
     "uptime": "85.38%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "58.62%",
-    "uptimeMonth": "90.48%",
+    "uptimeDay": "94.31%",
+    "uptimeWeek": "57.81%",
+    "uptimeMonth": "90.29%",
     "uptimeYear": "60.33%",
     "time": 623,
     "timeDay": 415,
@@ -351,7 +351,7 @@
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 751,
-      "2026-12-03": 1
+      "2026-12-03": 82
     }
   },
   {
